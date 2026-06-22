@@ -85,6 +85,17 @@ pip install httpx
 python3 test_analyzer.py
 ```
 
+#### Результат(Вариант Б)
+```bash
+{
+  "summary": "Инцидент связан с атакой на хост PROD_SERVERS, используя Tor-exit-node для входа в систему.",
+  "classification": "TP",
+  "justification": "Согласно правилам классификации, инцидент соответствует критическому TP. Источник с Tor-exit-node (185.220.101.47) и успешный вход в систему (outcome=success) подтверждают это.",
+  "recommended_action": "Эскалация на уровень INCIDENT, а также проведение дополнительных проверок для уточнения причины входа через Tor-exit-node.",
+  "confidence_score": "High"
+}
+```
+
 ## Docker
 
 ```bash
